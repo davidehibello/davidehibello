@@ -2,7 +2,7 @@
 <p> I design and build digital experiences that feel intuitive, purposeful, and human, combining design thinking with a strong engineering foundation.</p>
 
 <p>- I’m currently working on Archief- A new age fashion Social media Platform</p>
-<p>- Portfolio Website: <a href="https://davidehibello.com">davidehibello</a></p>
+// <p>- Portfolio Website: <a href="https://davidehibello.com">davidehibello</a></p>
 
 <h2>Contact</h2>
 <p><a href="https://www.linkedin.com/in/davidehibello/">LinkedIn</a></p>
