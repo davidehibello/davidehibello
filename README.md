@@ -1,12 +1,13 @@
 <h1>David Ehi-Bello</h1>
 <p> I design and build digital experiences that feel intuitive, purposeful, and human, combining design thinking with a strong engineering foundation.</p>
 
-<!--  <p>- I’m currently working on Archief- A new age fashion Social media Platform</p>  -->
+<p>- I’m currently working on Archief- A new age fashion Social media Platform</p> 
 <!-- <p>- Portfolio Website: <a href="https://davidehibello.com">davidehibello</a></p> -->
 
 <h2>Contact</h2>
 <p><a href="https://www.linkedin.com/in/davidehibello/">LinkedIn</a></p>
 
+<!--
 <h2>Built Projects</h2>
 <ul>
   <li><a href="https://github.com/davidehibello/RAG-Mortgage-Assistant">RAG Mortgage Assistant</a>: An AI-powered mortgage document assistant that uses retrieval-augmented generation to extract information, retrieve relevant context, and answer questions from complex financial documents. </li>
@@ -15,6 +16,7 @@
   <li><a href="https://github.com/davidehibello/DWA-Mobile-APP-Backend">DWA Mobile App Back-End</a>: A Node.js and Express backend providing authentication, job retrieval, user profile management, and API services for the DWA mobile application.</li>
   <li><a href="https://github.com/davidehibello/OCR-Engine-Comparison">OCR Engine Comparison</a>: An evaluation project comparing OCR engines for text extraction accuracy and performance across document-processing tasks.</li>
 </ul>
+-->
 
 <!--
 <h2>Software Development Projects:</h2>
